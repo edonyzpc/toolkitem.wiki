@@ -1,0 +1,2 @@
+# Edony's Mini Software Building Protocol
+Edony's Mini Software Building Protocol(EMSBP) is a self-defined mini software building flow which is born from _Code Complete_. As we all know, software engineering is too complex to apply into mini software development, efficiency issue, management issue, etc.
